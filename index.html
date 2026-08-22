@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PandaGroups-Travel Webstite</title>
+    <!--Font StyleSheet-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+        rel="stylesheet">
+    <!--My StyleSheet-->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="navbar__title">PandaGroups - Makes Travel Adventures</div>
+        <div class="navbor__links">
+            <div>Hotels</div>
+            <div>Flights</div>
+            <div>Restaurants</div>
+            <div>Activities</div>
+            <button class="signup__button">Sign Up</button>
+        </div>
+    </div>
+
+    <img class="img" src="./image/travel.jpg" alt="travel.png">
+
+    <div class="main">
+        <h1>Do something fun</h1>
+        <!-- Menu -->
+        <div class="menu">
+            <div class="menu-item ">
+                <i class="fa-regular fa-house"></i>
+                <span>Search All</span>
+            </div>
+
+            <div class="menu-item">
+                <i class="fa-regular fa-image"></i>
+                <span>Things to Do</span>
+            </div>
+
+            <div class="menu-item">
+                <i class="fa-solid fa-bed"></i>
+                <span>Hotels</span>
+            </div>
+
+            <div class="menu-item">
+                <i class="fa-solid fa-utensils"></i>
+                <span>Restaurants</span>
+            </div>
+
+        </div>
+
+         <!-- Search -->
+    <div class="search">
+
+        <div class="search__row">
+
+            <input
+                id="destination"
+                type="text"
+                placeholder="Where do you want to go?"
+            >
+
+            <select id="price">
+                <option value="">Price Range</option>
+                <option>₹1,000 - ₹3,000</option>
+                <option>₹3,000 - ₹7,000</option>
+                <option>₹7,000+</option>
+            </select>
+
+            <select id="rating">
+                <option value="">Rating</option>
+                <option>4+ ⭐</option>
+                <option>5 ⭐</option>
+            </select>
+
+            <button class="search-btn" onclick="searchTrip()">
+                Search
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+        <!-- Search Bar -->
+        <div class="search-box">
+
+            <div class="search-input">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text" placeholder="Attraction, activity or destination">
+            </div>
+
+            <button class="ask-ai">
+                Ask AI
+            </button>
+
+            <button class="search-button">
+                Search
+            </button>
+
+        </div>
+
+    </div>
+    <!--Flex Grow and Flex-basis-->
+    <div class="topics">
+        <h1 class="topics__title">Places We Provide</h1>
+        <div class="topics__container">
+            <h3>Tamil Nadu - Ooty,Kodikanal,Chennai,Mahabalipuram...</h3>
+            <h3>Goa - Beaches, Water Sports Night life...</h3>
+            <h3>Rajasthan - Jaipur,Udaipur,Jaisalmer...</h3>
+            <h3>Kerala - Munnar,Vagamon,Alleppey.Kochi...</h3>
+            <h3>Himachal Pradesh - Manali,Shimla,Dharamshala...</h3>
+            <h3>Uttra Pradesh - Agra,Varanasi,Ayodha...</h3>
+            <h3>Maharashtra - Mumbai,Lonavala,Mahabaleshwar...</h3>
+            <h3>Karnataka - Bagaluru,Mysuru,Coorg,Hampi...</h3>
+            <h3>West Bengal - Kolkata,Darjeeling,Sundarbans...</h3>
+        </div>
+    </div>
+
+                 <!--Recommended hotels-->
+    <div class="recommended">
+        <h1 class="recommended__title">Hotels:</h1>
+        <div class="recommended__container">
+            <div class="course-card">
+                <img src="./image/c1.jpg">
+                <h3>Tamil Nadu</h3>
+                <p>Grand Chennai GRT </p>
+                <p>A laxurious five-star hotel.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="course-card">
+                <img src="./image/c2.jpg">
+                <h3>Goa</h3>
+                <p>Grand Hyatt Goa</p>
+                <p>A laxurious beachfront resort.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="course-card">
+                <img src="./image/c3.jpg">
+                <h3>Rajasthan</h3>
+                <p>Rambagh palace</p>
+                <p>A luxurious heritage hotel in Jaipur.</p>
+                <p>4.9⭐⭐⭐⭐</p>
+            </div>
+            <div class="course-card">
+                <img src="./image/c4.jpg">
+                <h3>Kerala</h3>
+                <p>Kumarakom Lake Resort</p>
+                <p>A luxurious lakeside resort.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="course-card">
+                <img src="./image/c5.jpg">
+                <h3>Himachal Pradesh</h3>
+                <p>Wildflower Hall</p>
+                <p>A luxurious mountain resort in Shimla.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="course-card">
+                <img src="./image/c6.jpg">
+                <h3>Uttra Pradesh</h3>
+                <p>The Oberoi Amarvilas</p>
+                <p>A luxurious five-star hotel stunning views of the Taj Mahal.</p>
+                <p>4.9⭐⭐⭐⭐</p>
+            </div>
+             <div class="course-card">
+                <img src="./image/c7.jpg">
+                <h3>Maharashtra</h3>
+                <p>The Oberoi Mumbai</p>
+                <p>A luxurious five-star hotel elegant rooms, world-class dining.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="course-card">
+                <img src="./image/c8.jpg">
+                <h3>Karnataka</h3>
+                <p>The Leela Palace Bengaluru</p>
+                <p>A luxurious 5-star hotel its grand architecture, elegant rooms.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+        </div>
+    </div>
+
+             <!--Recommended Things to Do-->
+    <div class="explor">
+        <h1 class="explor__title">Popular Places:</h1>
+        <div class="explor__container">
+            <div class="course-card">
+                <img src="./image/d1.jpg">
+                <h3>Kodikanal</h3>
+                <p>Its cool climate, tea gardens, and scenic landscapes.</p>
+                <p>A mysterious cave in Kodaikanal</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="place-card">
+                <img src="./image/d2.jpeg">
+                <h3>Goa</h3>
+                <p>Goa-Water Sports</p>
+                <p>A popular coastal destination famous for its beautiful beaches, vibrant atmosphere, and exciting water sports.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="place-card">
+                <img src="./image/d3.jpeg">
+                <h3>Rajasthan</h3>
+                <p>Rajasthan-Udaipur</p>
+                <p>A vibrant state known for royal palaces.
+                A beautiful city famous for its lakes, grand palaces, and romantic royal heritage.</p>
+                <p>4.9⭐⭐⭐⭐</p>
+            </div>
+            <div class="place-card">
+                <img src="./image/d4.jpeg">
+                <h3>Kerala</h3>
+                <p>Kerala-Alleppey</p>
+                <p>A beautiful God destination. 
+                    Its peaceful backwaters, houseboats, and scenic waterways.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="place-card">
+                <img src="./image/d5.jpeg">
+                <h3>Himachal Pradesh</h3>
+                <p>Himachal Pradesh Manali</p>
+                <p>A scenic hill destination famous for snow-capped mountains, lush valleys, adventure activities, and beautiful landscapes.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="place-card">
+                <img src="./image/d6.jpeg">
+                <h3>Uttra Pradesh</h3>
+                <p>Uttar Pradesh – Agra</p>
+                <p>A historic city famous for the magnificent Taj Mahal and its rich Mughal heritage.</p>
+                <p>4.9⭐⭐⭐⭐</p>
+            </div>
+             <div class="place-card">
+                <img src="./image/d7.jpeg">
+                <h3>Maharashtra</h3>
+                <p>Maharashtra-Lonavala</p>
+                <p>A beautiful hill station in Maharashtra, famous for its lush green valleys, waterfalls, and scenic viewpoints.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="place-card">
+                <img src="./image/d8.jpeg">
+                <h3>Karnataka</h3>
+                <p>Karnataka-Coorg</p>
+                <p>A beautiful hill destination known for its lush coffee plantations, misty hills, waterfalls, and peaceful natural scenery.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+        </div>
+    </div>
+
+             <!--Recommended for Restaruants-->
+    <div class="explor">
+        <h1 class="food__title">Popular Restaurants:</h1>
+        <div class="food__container">
+            <div class="menus-card">
+                <img src="./image/r1.jpeg">
+                <h3>Tamil Nadu</h3>
+                <p>Tamil Nadu Restaurant-Kodaikanal-Aromas of Kodai </p>
+                <p>Veg & Non-veg Restaurant</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="menus-card">
+                <img src="./image/r2.jpeg">
+                <h3>Goa</h3>
+                <p>Goa Restaurants: Thalassa, Gunpowder</p>
+                <p>Veg & Non-Veg(Sea Food)</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="menus-card">
+                <img src="./image/r3.jpeg">
+                <h3>Rajasthan</h3>
+                <p>Rajasthan Restaurant;1135 AD, Bar Palladio</p>
+                <p>Veg & Non-veg Restaurant</p>
+                <p>A luxurious heritage hotel in Jaipur.</p>
+                <p>4.9⭐⭐⭐⭐</p>
+            </div>
+            <div class="menus-card">
+                <img src="./image/r4.jpeg">
+                <h3>Kerala</h3>
+                <p>Kerala Restaurant:Paragon Restaurant, Kashi Art Cafe</p>
+                <p>Veg & Non-veg Restaurant</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="menus-card">
+                <img src="./image/r5.jpg">
+                <h3>Himachal Pradesh</h3>
+                <p>Wildflower Hall</p>
+                <p>A luxurious mountain resort in Shimla.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="menus-card">
+                <img src="./image/r6.jpg">
+                <h3>Uttra Pradesh</h3>
+                <p>The Oberoi Amarvilas</p>
+                <p>A luxurious five-star hotel stunning views of the Taj Mahal.</p>
+                <p>4.9⭐⭐⭐⭐</p>
+            </div>
+             <div class="menus-card">
+                <img src="./image/r7.jpg">
+                <h3>Maharashtra</h3>
+                <p>The Oberoi Mumbai</p>
+                <p>A luxurious five-star hotel elegant rooms, world-class dining.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+            <div class="menus-card">
+                <img src="./image/r8.jpg">
+                <h3>Karnataka</h3>
+                <p>The Leela Palace Bengaluru</p>
+                <p>A luxurious 5-star hotel its grand architecture, elegant rooms.</p>
+                <p>4.9 ⭐⭐⭐⭐</p>
+            </div>
+        </div>
+    </div>
+    <!-- Footer -->
+<footer class="footer">
+    <p>&copy; 2026 PandaGroups. All rights reserved.</p>
+    <p>Email: support@pandagroups.com | Phone: +91 1234567890</p>
+</footer>
+
+</body>
+
+</html>

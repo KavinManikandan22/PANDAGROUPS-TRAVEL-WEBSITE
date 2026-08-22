@@ -1,0 +1,413 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    background: black;
+    color: yellow;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar__title {
+    font-size: 28px;
+    font-weight: bold;
+    color: yellow;
+}
+
+.navbor__links {
+    display: flex;
+    gap: 25px;
+    
+}
+
+.signup__button{
+    background-color: yellow;
+    color: black;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+.search-button:hover{
+    background: white;
+}
+.navbor__links div {
+    cursor: pointer;
+    padding: 8px;
+}
+
+.navbor__links div:hover {
+    background: yellow;
+    color: black;
+    border-radius: 5px;
+}
+
+.img {
+    width: 100%;
+    height: 500px;
+    margin-top: 76px;
+}
+
+
+h1 {
+    font-size: 72px;
+    font-weight: 700;
+    margin-bottom: 65px;
+}
+
+.main {
+    width: 100%;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    border-bottom: 1px solid #dddddd;
+    padding-bottom: 25px;
+}
+
+.menu-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 18px;
+    font-size: 25px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.menu-item i {
+    font-size: 25px;
+}
+
+.menu-item::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background-color: #222;
+    transition: width 0.3s ease;
+}
+
+.menu-item:hover::after {
+    width: 100%;
+}
+
+/* SEARCH */
+
+.search{
+    background: white;
+    padding: 20px;
+    margin: 10px auto 40px;
+    width: 86%;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    position: relative;
+}
+
+.search__row {
+    display: flex;
+    gap: 12px;
+}
+
+.search__row input,
+.search__row select {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/*My Search bar*/
+
+.search-box {
+    width: 92%;
+    max-width: 1250px;
+    height: 100px;
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+    border: 1px solid #777;
+    border-radius: 60px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.search-input {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    gap: 20px;
+}
+
+.search-input i {
+    font-size: 28px;
+}
+
+.search-input input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 22px;
+}
+
+.search-input input::placeholder {
+    color: #777;
+}
+
+.ask-ai {
+    height: 70px;
+    padding: 0 40px;
+    border: 1px solid #777;
+    border-radius: 40px;
+    background: white;
+    font-size: 21px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+
+.search-button {
+    height: 70px;
+    padding: 0 45px;
+    border: none;
+    border-radius: 40px;
+    background: yellow;
+    color: blacl;
+    font-size: 21px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-button:hover {
+    background: yellowgreen;
+}
+
+.topics{
+    padding: 10px;
+}
+
+.topics__container{
+    display: flex;
+    gap: 10px;
+    margin-top: 10PX;
+    flex-wrap: wrap;   
+}
+/*Animation*/
+.topics__container h3 {
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.topics__container h3:hover,
+.topics__container h3:active {
+    background: black;
+    color: white;
+}
+
+.topics__title {
+    margin: 20px;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.topics__container h3{
+    padding: 10px;
+    border: solid black 2px;
+    flex-grow: 1px;
+    flex-basis: 31%;
+    padding-bottom: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+}
+
+.topics__container{
+    margin: 10px;
+    padding-bottom: 10px;
+    border-bottom: solid black 1px;
+}
+
+<!--hotels-->
+
+.recommended{
+    margin-top: 5px;
+    padding: 5px;   
+}
+
+.recommended__title {
+    margin: 20px;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.recommended__container{
+    display: flex;
+    padding: 10px;
+    justify-content:space-between;
+    flex-wrap: wrap;
+    row-gap: 40px;
+    column-gap: 15px;
+    padding-bottom: 15px;
+    border-bottom: solid black 1px;
+    font-weight: bold;
+}
+
+.course-card h3{
+    font-size: 20px;
+    padding-bottom: 5px;
+    text-decoration: underline;
+}
+
+
+.course-card {
+    width: 300px;
+    margin-bottom: 30px;
+}
+
+.course-card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+<!--Place-->
+
+.explor{
+    margin-top: 5pxpx;
+    padding: 10px;   
+}
+
+.explor__title {
+    margin: 10px;
+    font-size: 50px;
+    margin-bottom: 10px;
+
+}
+
+.explor__container{
+     display: flex;
+    padding: 10px;
+    justify-content:space-between;
+    flex-wrap: wrap;
+    row-gap: 40px;
+    column-gap: 15px;
+    padding-bottom: 15px;
+    border-bottom: solid black 1px;
+    font-weight: bold;
+   
+}
+
+.place-card h3{
+    font-size: 20px;
+    padding-bottom: 5px;
+    text-decoration: underline;
+}
+
+.place-card {
+    width: 300px;
+    margin-bottom: 30px;
+}
+
+.place-card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+<!--Restaurants-->
+
+.food{
+    margin-top: 5pxpx;
+    padding: 10px;   
+}
+
+.food__title {
+    margin: 10px;
+    font-size: 50px;
+    margin-bottom: 10px;
+
+}
+
+.food__container{
+    display: flex;
+    padding: 10px;
+    justify-content:space-between;
+    flex-wrap: wrap;
+    row-gap: 40px;
+    column-gap: 15px;
+    padding-bottom: 15px;
+    border-bottom: solid black 1px;
+    font-weight: bold;
+   
+}
+
+.menus-card h3{
+    font-size: 20px;
+    padding-bottom: 5px;
+    text-decoration: underline;
+}
+
+.menus-card {
+    width: 300px;
+    margin-bottom: 30px;
+}
+
+.menus-card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.footer {
+    background: black;
+    color: yellow;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+/* Media screen view*/
+@media (max-width: 768px) {
+     h1 {
+        font-size: 36px;
+    }
+    .navbar {
+        flex-wrap: wrap;
+    }
+    .search__row,
+    .search-box {
+        flex-wrap: wrap;
+        height: auto;
+    }
+    .course-card,
+    .place-card,
+    .menus-card {
+        width: 100%;
+    }
+    .topics__container h3 {
+        flex-basis: 100%;
+    }
+}
